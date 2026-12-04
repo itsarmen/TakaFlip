@@ -1,3 +1,5 @@
+![TakaFlip banner](assets/banner.png)
+
 # TakaFlip
 
 > One-click conversion of Bikroy BDT property prices to USD or Georgian Lari (GEL).
@@ -48,6 +50,8 @@ popup.html       Toolbar popup markup
 popup.css        Popup styles
 popup.js         Popup logic and rate fetching
 icons/           Extension icons
+assets/banner.png README banner
+scripts/         Helper scripts (banner generation)
 TakaFlip.xpi     Packaged, installable build
 LICENSE          MIT license
 ```
