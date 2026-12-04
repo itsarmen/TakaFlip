@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<!-- TakaFlip — Copyright (c) 2026 itsarmen · MIT License -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TakaFlip</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">৳</div>
+      <div class="brand-text">
+        <h1>TakaFlip</h1>
+        <p>Bikroy prices · BDT → USD / GEL</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="grid">
+      <button id="usd" class="cur" type="button">
+        <span class="sym">$</span>
+        <span class="lbl">US Dollar</span>
+        <span class="code">USD</span>
+      </button>
+      <button id="gel" class="cur" type="button">
+        <span class="sym">₾</span>
+        <span class="lbl">Georgian Lari</span>
+        <span class="code">GEL</span>
+      </button>
+    </div>
+
+    <button id="reset" class="reset" type="button">Show original BDT</button>
+
+    <div id="rate-info" class="rate-info">Loading exchange rate…</div>
+    <div id="status" class="status" role="status"></div>
+
+    <div class="foot">
+      <span>© 2026 itsarmen · bikroy.com</span>
+      <button id="refresh" class="link" type="button">Refresh rate</button>
+    </div>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>

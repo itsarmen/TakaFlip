@@ -1,0 +1,38 @@
+{
+  "manifest_version": 2,
+  "name": "TakaFlip – Bikroy BDT to USD/GEL",
+  "version": "1.0.0",
+  "description": "One-click conversion of Bikroy BDT property prices to USD or Georgian Lari (GEL).",
+  "icons": {
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png",
+    "128": "icons/icon-128.png"
+  },
+  "permissions": [
+    "storage",
+    "activeTab",
+    "*://*.bikroy.com/*",
+    "https://open.er-api.com/*"
+  ],
+  "browser_action": {
+    "default_title": "TakaFlip",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icons/icon-48.png",
+      "96": "icons/icon-96.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.bikroy.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "takaflip@bikroy.converter",
+      "strict_min_version": "109.0"
+    }
+  }
+}
