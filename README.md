@@ -1,4 +1,4 @@
-![TakaFlip banner](assets/banner.png)
+![TakaFlip banner](assets/banner.png?v=2)
 
 # TakaFlip
 

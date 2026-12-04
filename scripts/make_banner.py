@@ -65,13 +65,13 @@ def main():
 
     draw = ImageDraw.Draw(base)
 
-    # Taka badge
-    draw.ellipse([80, 100, 300, 320], fill=(255, 255, 255, 26), outline=(255, 255, 255, 90), width=3)
+    # Taka badge (solid white disc, dark glyph for contrast)
+    draw.ellipse([80, 100, 300, 320], fill=(255, 255, 255, 245))
     symbol_font = load_font(["NirmalaB.ttf", "Nirmala.ttf", "seguisym.ttf"], 150)
     bbox = draw.textbbox((0, 0), TAKA, font=symbol_font)
     tw, th = bbox[2] - bbox[0], bbox[3] - bbox[1]
     draw.text((190 - tw / 2 - bbox[0], 210 - th / 2 - bbox[1]), TAKA,
-              font=symbol_font, fill=(255, 255, 255, 245))
+              font=symbol_font, fill=(11, 18, 32, 255))
 
     # Title and subtitle
     title_font = load_font(["segoeuib.ttf", "seguisb.ttf", "arialbd.ttf"], 118)
@@ -90,9 +90,9 @@ def main():
         text_w, text_h = b[2] - b[0], b[3] - b[1]
         width = text_w + pad * 2
         draw.rounded_rectangle([x, y, x + width, y + height], radius=height / 2,
-                               fill=(255, 255, 255, 34), outline=(255, 255, 255, 80), width=2)
+                               fill=(255, 255, 255, 235))
         draw.text((x + pad, y + (height - text_h) / 2 - b[1]), label,
-                  font=pill_font, fill=(255, 255, 255, 235))
+                  font=pill_font, fill=(11, 18, 32, 255))
         x += width + 12
 
     # Footer
