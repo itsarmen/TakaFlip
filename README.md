@@ -1,4 +1,4 @@
-![TakaFlip banner](assets/banner.png?v=2)
+![TakaFlip banner](assets/takaflip-banner.png)
 
 # TakaFlip
 
@@ -50,7 +50,7 @@ popup.html       Toolbar popup markup
 popup.css        Popup styles
 popup.js         Popup logic and rate fetching
 icons/           Extension icons
-assets/banner.png README banner
+assets/takaflip-banner.png README banner
 scripts/         Helper scripts (banner generation)
 TakaFlip.xpi     Packaged, installable build
 LICENSE          MIT license

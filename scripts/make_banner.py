@@ -11,7 +11,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 W, H = 1280, 400
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "assets" / "banner.png"
+OUT = ROOT / "assets" / "takaflip-banner.png"
 
 TEAL = (20, 184, 166)
 BLUE = (37, 99, 235)
